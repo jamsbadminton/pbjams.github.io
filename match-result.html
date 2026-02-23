@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Match Result - PB Garuda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">PB GARUDA</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="athletes.html">Athletes</a>
+    <a href="rangking.html">Rangkings</a>
+    <a href="organization.html">Organization</a>
+    <a href="match-result.html" class="active">Match Result</a>
+    <a href="achievements.html">Achievements</a>
+    <a href="photo-view.html">Gallery</a>
+  </nav>
+</header>
+
+<section class="match-section">
+  <h2>Hasil Pertandingan Internal</h2>
+  
+  <div class="match-filter">
+
+	<input type="text" id="searchName" placeholder="Cari Nama Pemain...">
+
+	<input type="date" id="filterDate">
+
+  <select id="filterMonth">
+    <option value="">Filter Bulan</option>
+	<option value="01">Januari</option>
+    <option value="02">Februari</option>
+	<option value="03">Maret</option>
+    <option value="04">April</option>
+	<option value="05">Mei</option>
+    <option value="06">Juni</option>
+	<option value="07">Juli</option>
+    <option value="08">Agustus</option>
+	<option value="09">September</option>
+    <option value="10">Oktober</option>
+	<option value="11">November</option>
+    <option value="12">Desember</option>
+  </select>
+
+  <select id="filterYear">
+    <option value="">Filter Tahun</option>
+    <option value="2025">2025</option>
+	<option value="2026">2026</option>
+    <option value="2027">2027</option>
+	<option value="2028">2028</option>
+  </select>
+
+  <button onclick="applyFilter()">Filter</button>
+  <button onclick="resetFilter()">Reset</button>
+
+	</div>
+
+	<div class="pagination" id="pagination"></div>
+  
+  <div class="match-table-wrapper">
+    <table class="match-table">
+      <thead>
+        <tr>
+          <th>Date</th>
+          <th>Pasangan 1</th>
+          <th>Score</th>
+          <th>Pasangan 2</th>
+          <th>Category</th>
+        </tr>
+      </thead>
+      <tbody>
+		<tr>
+		  <td>01 Feb 2026</td>
+		  <td>Doni / Soni</td>
+		  <td>42 - 38</td>
+		  <td>Deddy / Away</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>02 Feb 2026</td>
+		  <td>Wahono / Udin</td>
+		  <td>39 - 42</td>
+		  <td>Yoga / Achlis</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>03 Feb 2026</td>
+		  <td>Adzat / Purwanto</td>
+		  <td>42 - 36</td>
+		  <td>Zul / Yusuf</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>04 Feb 2026</td>
+		  <td>Ari / Mudira</td>
+		  <td>41 - 39</td>
+		  <td>Kharis / Dian</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>05 Feb 2026</td>
+		  <td>Andre / Dingun</td>
+		  <td>37 - 42</td>
+		  <td>Derry / Syarief</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>06 Feb 2026</td>
+		  <td>Anton / Rosyid</td>
+		  <td>42 - 34</td>
+		  <td>Yohanes / Widi</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>07 Feb 2026</td>
+		  <td>Mujib / Doni</td>
+		  <td>38 - 42</td>
+		  <td>Soni / Deddy</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>08 Feb 2026</td>
+		  <td>Away / Wahono</td>
+		  <td>42 - 40</td>
+		  <td>Udin / Yoga</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>09 Feb 2026</td>
+		  <td>Achlis / Adzat</td>
+		  <td>35 - 42</td>
+		  <td>Purwanto / Zul</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>10 Feb 2026</td>
+		  <td>Yusuf / Ari</td>
+		  <td>42 - 33</td>
+		  <td>Mudira / Kharis</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>11 Feb 2026</td>
+		  <td>Dian / Andre</td>
+		  <td>42 - 37</td>
+		  <td>Dingun / Derry</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>12 Feb 2026</td>
+		  <td>Syarief / Anton</td>
+		  <td>39 - 42</td>
+		  <td>Rosyid / Yohanes</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>13 Feb 2026</td>
+		  <td>Widi / Mujib</td>
+		  <td>42 - 30</td>
+		  <td>Doni / Away</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>14 Feb 2026</td>
+		  <td>Soni / Wahono</td>
+		  <td>40 - 42</td>
+		  <td>Udin / Achlis</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>15 Feb 2026</td>
+		  <td>Yoga / Adzat</td>
+		  <td>42 - 39</td>
+		  <td>Purwanto / Yusuf</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>16 Feb 2026</td>
+		  <td>Zul / Ari</td>
+		  <td>38 - 42</td>
+		  <td>Mudira / Dian</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>17 Feb 2026</td>
+		  <td>Kharis / Andre</td>
+		  <td>42 - 36</td>
+		  <td>Dingun / Anton</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>18 Feb 2026</td>
+		  <td>Derry / Rosyid</td>
+		  <td>37 - 42</td>
+		  <td>Syarief / Widi</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>19 Feb 2026</td>
+		  <td>Mujib / Soni</td>
+		  <td>42 - 31</td>
+		  <td>Deddy / Wahono</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>20 Feb 2026</td>
+		  <td>Udin / Adzat</td>
+		  <td>39 - 42</td>
+		  <td>Yoga / Zul</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>21 Feb 2026</td>
+		  <td>Yusuf / Mudira</td>
+		  <td>42 - 35</td>
+		  <td>Ari / Kharis</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>22 Feb 2026</td>
+		  <td>Dian / Dingun</td>
+		  <td>41 - 42</td>
+		  <td>Andre / Derry</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>23 Feb 2026</td>
+		  <td>Anton / Widi</td>
+		  <td>42 - 33</td>
+		  <td>Rosyid / Mujib</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>24 Feb 2026</td>
+		  <td>Doni / Yoga</td>
+		  <td>42 - 28</td>
+		  <td>Soni / Achlis</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+		<tr>
+		  <td>25 Feb 2026</td>
+		  <td>Deddy / Yusuf</td>
+		  <td>36 - 42</td>
+		  <td>Away / Ari</td>
+		  <td>Men's Doubles</td>
+		</tr>
+
+      </tbody>
+    </table>
+  </div>
+
+</section>
+
+<footer>
+  <p>© 2026 Garuda Badminton Club</p>
+</footer>
+
+<script>
+const rowsPerPage = 10;
+const table = document.querySelector(".match-table tbody");
+
+const originalRows = Array.from(table.querySelectorAll("tr")); // simpan data asli
+let rows = [...originalRows]; // working copy
+
+let currentPage = 1;
+
+
+function displayTable(page, filteredRows = rows) {
+    table.innerHTML = "";
+    const start = (page - 1) * rowsPerPage;
+    const end = start + rowsPerPage;
+    const paginatedItems = filteredRows.slice(start, end);
+
+    paginatedItems.forEach(row => table.appendChild(row));
+
+    setupPagination(filteredRows);
+}
+
+function setupPagination(filteredRows) {
+    const pageCount = Math.ceil(filteredRows.length / rowsPerPage);
+    const pagination = document.getElementById("pagination");
+    pagination.innerHTML = "";
+
+    for (let i = 1; i <= pageCount; i++) {
+        const btn = document.createElement("button");
+        btn.innerText = i;
+        btn.classList.add("page-btn");
+        if (i === currentPage) btn.classList.add("active");
+
+        btn.addEventListener("click", () => {
+            currentPage = i;
+            displayTable(currentPage, filteredRows);
+        });
+
+        pagination.appendChild(btn);
+    }
+}
+
+function applyFilter() {
+    const nameValue = document.getElementById("searchName").value.toLowerCase();
+    const dateValue = document.getElementById("filterDate").value;
+    const monthValue = document.getElementById("filterMonth").value;
+    const yearValue = document.getElementById("filterYear").value;
+
+    let filtered = rows.filter(row => {
+        const dateText = row.cells[0].innerText;
+        const players = row.cells[1].innerText + " " + row.cells[3].innerText;
+
+        let matchName = players.toLowerCase().includes(nameValue);
+
+        let matchDate = true;
+        if (dateValue) {
+			const selectedDate = new Date(dateValue);
+			const rowDate = new Date(dateText);
+			matchDate = rowDate.toDateString() === selectedDate.toDateString();
+		}
+
+
+        let matchMonth = true;
+		if (monthValue) {
+			const month = new Date(dateText).getMonth() + 1;
+			matchMonth = month.toString().padStart(2, '0') === monthValue;
+		}
+
+        let matchYear = true;
+        if (yearValue) {
+            matchYear = dateText.includes(yearValue);
+        }
+
+        return matchName && matchDate && matchMonth && matchYear;
+    });
+
+    currentPage = 1;
+    displayTable(currentPage, filtered);
+}
+
+function resetFilter() {
+    document.getElementById("searchName").value = "";
+    document.getElementById("filterDate").value = "";
+    document.getElementById("filterMonth").value = "";
+    document.getElementById("filterYear").value = "";
+
+    rows = [...originalRows]; // kembali ke data asli
+    currentPage = 1;
+    displayTable(currentPage, rows);
+}
+
+displayTable(currentPage);
+</script>
+
+</body>
+</html>
