@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Photo View - PB Garuda</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="photo-page">
+
+<a class="back-btn" onclick="goBack()">← Back</a>
+
+<div class="photo-viewer">
+  <img class="main-photo" id="mainPhoto">
+
+  <div class="photo-info">
+    <h2 id="photoTitle"></h2>
+    <p id="photoDesc"></p>
+  </div>
+
+  <div class="nav-btn prev" id="prevBtn">‹</div>
+  <div class="nav-btn next" id="nextBtn">›</div>
+</div>
+
+<script>
+/* ===========================
+   DATA FOTO (JPG FILES)
+=========================== */
+
+const photos = [
+  {
+    src: "assets/gallery/1.jpg",
+    title: "Tournament Puri Harmoni 8",
+    desc: "Blok A • Tahun 2025"
+  },
+  {
+    src: "assets/gallery/2.jpg",
+    title: "Tournament Puri Harmoni 8",
+    desc: "Blok A • Tahun 2025"
+  },
+  {
+    src: "assets/gallery/3.jpg",
+    title: "Supporter Tournament Puri Harmoni 8",
+    desc: "Blok A • Tahun 2025"
+  }
+];
+
+/* ===========================
+   LOGIC
+=========================== */
+
+let currentIndex = 0;
+
+const mainPhoto = document.getElementById("mainPhoto");
+const photoTitle = document.getElementById("photoTitle");
+const photoDesc = document.getElementById("photoDesc");
+
+function showPhoto(index) {
+  mainPhoto.src = photos[index].src;
+  photoTitle.textContent = photos[index].title;
+  photoDesc.textContent = photos[index].desc;
+}
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+  currentIndex = (currentIndex + 1) % photos.length;
+  showPhoto(currentIndex);
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+  currentIndex = (currentIndex - 1 + photos.length) % photos.length;
+  showPhoto(currentIndex);
+});
+
+function goBack() {
+  window.location.href = "index.html";
+}
+
+/* AUTO LOAD FIRST PHOTO */
+showPhoto(currentIndex);
+
+</script>
+
+</body>
+</html>
